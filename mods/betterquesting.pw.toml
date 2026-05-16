@@ -1,0 +1,15 @@
+name = "BetterQuesting"
+filename = "BetterQuesting-3.8.53-GTNH-pre.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.8.53-GTNH-pre/BetterQuesting-3.8.53-GTNH-pre.jar"
+hash-format = "sha256"
+hash = "7e2a3731c96a06f55c1747b9e8b8ba7a1d53ddf759b34a8e7abf70484bdbe94f"
+
+[update]
+[update.github]
+branch = "master"
+regex = "BetterQuesting-\\d+.\\d+.\\d+-GTNH(-pre){0,1}.jar"
+slug = "GTNewHorizons/BetterQuesting"
+tag = "3.8.53-GTNH-pre"

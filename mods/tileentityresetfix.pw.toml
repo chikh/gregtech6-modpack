@@ -1,0 +1,15 @@
+name = "TileEntityResetFix"
+filename = "TileEntityResetFix-1.0.1-noreq.jar"
+side = "both"
+
+[download]
+url = "https://github.com/TCLProject/TileEntityResetFix/releases/download/1.0.1-noreq/TileEntityResetFix-1.0.1-noreq.jar"
+hash-format = "sha256"
+hash = "97fdd03ebf6b519c7687f05b7052acbd44c270248163f357001db207ac175474"
+
+[update]
+[update.github]
+branch = "1.7.10-standalone"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "TCLProject/TileEntityResetFix"
+tag = "1.0.1-noreq"

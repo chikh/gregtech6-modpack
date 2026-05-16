@@ -1,0 +1,13 @@
+name = "GT6-minimal"
+author = "ChiCalculus"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5b20ae047d0c4de885c179a0a8e7cf7c24c452d8ed779fad47bbeaeb1c78acbc"
+
+[versions]
+forge = "10.13.4.1614"
+minecraft = "1.7.10"

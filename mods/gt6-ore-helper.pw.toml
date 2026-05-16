@@ -1,0 +1,15 @@
+name = "GT6-Ore-Helper"
+filename = "GT6OreHelper-1.7.10-0.0.5-p1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/chikh/GT6-Ore-Helper/releases/download/1.7.10-0.0.5-p1/GT6OreHelper-1.7.10-0.0.5-p1.jar"
+hash-format = "sha256"
+hash = "a81dfe6e6d181d5da11c62721c297a071d8e1905444aa3a82ab2fb4a526e33f4"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "chikh/GT6-Ore-Helper"
+tag = "1.7.10-0.0.5-p1"

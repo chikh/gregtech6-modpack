@@ -1,0 +1,15 @@
+name = "GTNHLib"
+filename = "gtnhlib-0.9.68.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.9.68/gtnhlib-0.9.68.jar"
+hash-format = "sha256"
+hash = "ec7335fee40157f5228dd2014cb7f611e93625b7ce22f3d2e57ea454c93c6b98"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "GTNewHorizons/GTNHLib"
+tag = "0.9.68"
