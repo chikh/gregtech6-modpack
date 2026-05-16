@@ -1941,6 +1941,10 @@ file = "config/gregtech/QwerTech.cfg"
 hash = "910d8994ac0b8bd2aab862a2e772e85d634bddd90a2f01f733c669b84930bff1"
 
 [[files]]
+file = "config/gregtech/oreprocessing.cfg"
+hash = "fd6868ac34e0bfe89201a5ab0215504e7ffb721b7f17f112af92594eef4f1e7d"
+
+[[files]]
 file = "config/gregtech/qwertech.cfg"
 hash = "910d8994ac0b8bd2aab862a2e772e85d634bddd90a2f01f733c669b84930bff1"
 
