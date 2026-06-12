@@ -73,6 +73,10 @@ file = "config/NuclearCraft/NCConfig.cfg"
 hash = "4a5645912deddf4c312dd0d3c0cec63311f5fb0d3c7a302132c07509f4b3b0e9"
 
 [[files]]
+file = "config/OpenBlocks.cfg"
+hash = "eba696aedb7af0a08ffac10829408e3e1a195e036adca68d775afa161be70080"
+
+[[files]]
 file = "config/PneumaticCraft.cfg"
 hash = "90c95666948bede9e2da1b02e3b74a53694b903028e26e0b8cac46406c002187"
 
@@ -2039,11 +2043,6 @@ hash = "579f27fc9021913819f613a85fbae89eaa9ff0d1e87c813b81359c095bf4880b"
 metafile = true
 
 [[files]]
-file = "mods/gravestone-mod.pw.toml"
-hash = "d451fd8fe5310103844d248fe6826636bb1ac4cbcd62b2bb2f49c18e5f02489b"
-metafile = true
-
-[[files]]
 file = "mods/gregtech.pw.toml"
 hash = "09983d602cc373d0c17cb68b9a439ee5fd82635afb2ca35f336cfa2dece269df"
 metafile = true
@@ -2096,6 +2095,16 @@ metafile = true
 [[files]]
 file = "mods/notenoughitems.pw.toml"
 hash = "e83c4884f8fc720ce7cb11dee7e5ba8dfeda6f4f4cef7209898b581fdd5fae52"
+metafile = true
+
+[[files]]
+file = "mods/openblocks.pw.toml"
+hash = "cae32d0eb5390fd5181f438f936678ef9f219ceeb7ac40bde7d39cc23ac54ebd"
+metafile = true
+
+[[files]]
+file = "mods/openmodslib.pw.toml"
+hash = "ae912ee0f90561201244caf70ad5714c4147abff2e1955b269635c6c9557ed6a"
 metafile = true
 
 [[files]]
