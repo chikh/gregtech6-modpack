@@ -1,15 +1,15 @@
 name = "lwjgl3ify"
-filename = "lwjgl3ify-3.0.17.jar"
+filename = "lwjgl3ify-3.0.24.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.17/lwjgl3ify-3.0.17.jar"
+url = "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.24/lwjgl3ify-3.0.24.jar"
 hash-format = "sha256"
-hash = "886f0044149a085c3cdf2728b583cd630b652f7094e413ed3d4cd880a788e55b"
+hash = "ae1d7c9f66977b909d03d166b0f854825e2125ff7b88836915059e50f55d8655"
 
 [update]
 [update.github]
 branch = "master"
 regex = "lwjgl3ify-\\d+.\\d+.\\d+.jar"
 slug = "GTNewHorizons/lwjgl3ify"
-tag = "3.0.17"
+tag = "3.0.24"

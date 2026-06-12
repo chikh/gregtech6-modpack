@@ -1,15 +1,15 @@
 name = "OpenBlocks"
-filename = "OpenBlocks-1.12.14-GTNH.jar"
+filename = "OpenBlocks-1.12.15-GTNH.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.12.14-GTNH/OpenBlocks-1.12.14-GTNH.jar"
+url = "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.12.15-GTNH/OpenBlocks-1.12.15-GTNH.jar"
 hash-format = "sha256"
-hash = "b3749dd6895e8f5d69e8e6d0674a9770c509e2105eda7b8920f56b51f8316249"
+hash = "22425ef4a0d37f7a9c27e859bb6d40dce50e598ccc21829c91b5d335ed89af82"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/OpenBlocks"
-tag = "1.12.14-GTNH"
+tag = "1.12.15-GTNH"

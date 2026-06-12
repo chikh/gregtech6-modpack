@@ -1,15 +1,15 @@
 name = "CoreTweaks"
-filename = "coretweaks-0.3.4.2-GTNH.jar"
+filename = "coretweaks-0.3.4.7-GTNH.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/CoreTweaks/releases/download/0.3.4.2-GTNH/coretweaks-0.3.4.2-GTNH.jar"
+url = "https://github.com/GTNewHorizons/CoreTweaks/releases/download/0.3.4.7-GTNH/coretweaks-0.3.4.7-GTNH.jar"
 hash-format = "sha256"
-hash = "f793285eee9819de43dec39cf39333ceec51f119ec1fbb385619c4188de7736d"
+hash = "89c117aeee723df3a31d8d341626e7d080b78e50e23564c889e59b198f9bde9b"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/CoreTweaks"
-tag = "0.3.4.2-GTNH"
+tag = "0.3.4.7-GTNH"

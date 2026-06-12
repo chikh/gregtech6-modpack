@@ -1,11 +1,11 @@
 name = "UniMixins"
-filename = "+unimixins-all-1.7.10-0.3.0.jar"
+filename = "+unimixins-all-1.7.10-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/LegacyModdingMC/UniMixins/releases/download/0.3.0/%2Bunimixins-all-1.7.10-0.3.0.jar"
+url = "https://github.com/LegacyModdingMC/UniMixins/releases/download/0.3.1/%2Bunimixins-all-1.7.10-0.3.1.jar"
 hash-format = "sha256"
-hash = "1cb351ed49fdd81a478bf4b8727daabf292ca43dad6398e36b0f593061dc6811"
+hash = "ad0ea4f92daf7bf7ec5c10e16258425e47929126954aea5d80df69ce26cd7318"
 
 [update]
 [update.github]
