@@ -2023,6 +2023,11 @@ hash = "1cacf48b2b402b85126c8bd7c3052c2565a5bc3155b2b146670fed9c17ba9669"
 metafile = true
 
 [[files]]
+file = "mods/carpentersblocks.pw.toml"
+hash = "0fd7edff26b29778482c112c75b83619906f1d5e3058a7c529de1c73d11cfef1"
+metafile = true
+
+[[files]]
 file = "mods/codechickencore.pw.toml"
 hash = "80e1926f8884b4523182dd8c9007dc561063c774eeb517f93c93dd1197241b54"
 metafile = true
