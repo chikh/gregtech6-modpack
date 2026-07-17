@@ -1,15 +1,15 @@
 name = "CarpentersBlocks"
-filename = "CarpentersBlocks-3.7.2-GTNH.jar"
+filename = "CarpentersBlocks-3.7.3-GTNH.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/CarpentersBlocks/releases/download/3.7.2-GTNH/CarpentersBlocks-3.7.2-GTNH.jar"
+url = "https://github.com/GTNewHorizons/CarpentersBlocks/releases/download/3.7.3-GTNH/CarpentersBlocks-3.7.3-GTNH.jar"
 hash-format = "sha256"
-hash = "bbddfb43e3e1a5f95d1750f762fda5caf59b402a0f55b7150aad893d7451692c"
+hash = "39bbeb0938a2531cf63a423067a0707578bd6dcf9da99a27ab648a81f887c957"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/CarpentersBlocks"
-tag = "3.7.2-GTNH"
+tag = "3.7.3-GTNH"

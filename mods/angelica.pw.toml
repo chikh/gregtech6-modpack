@@ -1,15 +1,15 @@
 name = "Angelica"
-filename = "angelica-2.1.36.jar"
+filename = "angelica-2.1.54.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/Angelica/releases/download/2.1.36/angelica-2.1.36.jar"
+url = "https://github.com/GTNewHorizons/Angelica/releases/download/2.1.54/angelica-2.1.54.jar"
 hash-format = "sha256"
-hash = "97805f38a03d35117055bcbc51dea6a37024c160f89428e0ed5f811289612f99"
+hash = "c805cf86843cb9134f2bc9c74267b2c1e7b4237f6d505a3a6ffd92fdd86a7c3a"
 
 [update]
 [update.github]
 branch = "master"
 regex = "angelica-\\d+.\\d+.\\d+.jar"
 slug = "GTNewHorizons/Angelica"
-tag = "2.1.36"
+tag = "2.1.54"

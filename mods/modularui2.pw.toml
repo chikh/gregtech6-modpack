@@ -1,15 +1,15 @@
 name = "ModularUI2"
-filename = "modularui2-2.3.74-1.7.10.jar"
+filename = "modularui2-2.3.80-1.7.10.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/ModularUI2/releases/download/2.3.74-1.7.10/modularui2-2.3.74-1.7.10.jar"
+url = "https://github.com/GTNewHorizons/ModularUI2/releases/download/2.3.80-1.7.10/modularui2-2.3.80-1.7.10.jar"
 hash-format = "sha256"
-hash = "ac3abce9fa86d2f8edb53b8ea84fd2fc922d08138770c6f2d28d7084fa0bd683"
+hash = "e8d757ff30b34e23eec638515bee98892fe438f284d402dae06e4bab6fe2db87"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/ModularUI2"
-tag = "2.3.74-1.7.10"
+tag = "2.3.80-1.7.10"

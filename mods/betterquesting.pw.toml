@@ -1,15 +1,15 @@
 name = "BetterQuesting"
-filename = "BetterQuesting-3.8.71-GTNH.jar"
+filename = "BetterQuesting-3.8.74-GTNH.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.8.71-GTNH/BetterQuesting-3.8.71-GTNH.jar"
+url = "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.8.74-GTNH/BetterQuesting-3.8.74-GTNH.jar"
 hash-format = "sha256"
-hash = "97d892072da1b34ab8e36549b5fb160b73219150f7ed431b990bc6ff56ad9bc8"
+hash = "62aab8fbecdbb2424e6f420b3700f40f8b4a080bd4715bbc10595f0f14aefed3"
 
 [update]
 [update.github]
 branch = "master"
 regex = "BetterQuesting-\\d+.\\d+.\\d+-GTNH(-pre){0,1}.jar"
 slug = "GTNewHorizons/BetterQuesting"
-tag = "3.8.71-GTNH"
+tag = "3.8.74-GTNH"

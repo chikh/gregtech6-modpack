@@ -1994,7 +1994,7 @@ hash = "24874bb654fe1fd9291f1c1b08fd4c79a977d959e0ecaeb232ce9b7928e87b8c"
 
 [[files]]
 file = "mods/angelica.pw.toml"
-hash = "d69b1f1494a09b586fbd9b040390f84ad75df2b98de62a24d65e0f239338d0bc"
+hash = "2488ee6d4af36dc9450ec344350f6f14e81e3224feb039729f30be00b03ebc20"
 metafile = true
 
 [[files]]
@@ -2014,7 +2014,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterquesting.pw.toml"
-hash = "d08df398457a1a28eca02691a3e3a66abe2aa98523a15edc9e108e842de6a66e"
+hash = "bfa066214717ee3ad94c68aa1bcde4d4ce3ba04a95ef70ce333cb9dad0dd04a1"
 metafile = true
 
 [[files]]
@@ -2024,12 +2024,12 @@ metafile = true
 
 [[files]]
 file = "mods/carpentersblocks.pw.toml"
-hash = "0fd7edff26b29778482c112c75b83619906f1d5e3058a7c529de1c73d11cfef1"
+hash = "9512ea4bc863cb539d90f49b5e018e761c265dd225b755c03793085493116252"
 metafile = true
 
 [[files]]
 file = "mods/codechickencore.pw.toml"
-hash = "80e1926f8884b4523182dd8c9007dc561063c774eeb517f93c93dd1197241b54"
+hash = "1b13f51aeb272196fb6d4b535df4cb5a5ded36f356e707745db018ffc60dd9ba"
 metafile = true
 
 [[files]]
@@ -2059,32 +2059,32 @@ metafile = true
 
 [[files]]
 file = "mods/gtnhlib.pw.toml"
-hash = "31751fb6c179ae0b4b95a4a74bbe10b7ad0d855a68b053b8c15a9ba2880a3b35"
+hash = "be1565e24530d35aad20bc1512d35e78eae9500e0fa0bff384410d20fe5f699c"
 metafile = true
 
 [[files]]
 file = "mods/hodgepodge.pw.toml"
-hash = "cac77517401d04c1177766a3da5ed077f2dbb8165e9f7c53f0fc188809202829"
+hash = "0226d700da9badf7009795448d3fb60e42e062dc7565cbbceea98648a3b4f922"
 metafile = true
 
 [[files]]
 file = "mods/inventorybogosorter.pw.toml"
-hash = "6f186defa27b8603dfe5ffa20172ef6d10e571815e0bb2bed6d85028fc66131f"
+hash = "3c2b963f32a13cd1e3e3f333862327b2f344415dd680daac79e96a9286d6e69e"
 metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "a47a2dd0317dda7206d87fda3ca15ded7f7e5e1f2119b6123bb2ef2de15307b9"
+hash = "905aed50296082c69f54c3ce97bab22c13aee65a7ca0da73047c61c325a15d7f"
 metafile = true
 
 [[files]]
 file = "mods/lwjgl3ify.pw.toml"
-hash = "ae1756ffe8a0d7d24e5f1fd9da3cc6487a8178abe78544399c5f810b6f4935eb"
+hash = "0e3c237e8c3acb0033376d0c7cdbdc8a7974823aff3ebcb80aa04d4392d35511"
 metafile = true
 
 [[files]]
 file = "mods/modularui2.pw.toml"
-hash = "fcf8fe4487844613ddc27cb77f42ac53c815cc03d3efdce3eb4d93edd6c9425f"
+hash = "49b65ee77f40ebf959378a83db9880606c5cbf46c22be8820a681b13235cc8a0"
 metafile = true
 
 [[files]]
@@ -2099,7 +2099,7 @@ metafile = true
 
 [[files]]
 file = "mods/notenoughitems.pw.toml"
-hash = "df737cba168862e679abc955aab20967d90e76084f2468f41438e129e6536bbd"
+hash = "47360ed5125a509c4e7d13056cfa578fb8e12a3dc7b6adb64b5238e98b105544"
 metafile = true
 
 [[files]]
@@ -2119,7 +2119,7 @@ metafile = true
 
 [[files]]
 file = "mods/serverutilities.pw.toml"
-hash = "ed4aa4c127dcd207751e1e0aa6722921e81d1b18935b0ff9d0ab656cca76467a"
+hash = "80f94d083e78e7a2e78840754b1eade1c40db5cef1ff7583735beed683a9ad7f"
 metafile = true
 
 [[files]]
