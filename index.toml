@@ -1999,7 +1999,7 @@ metafile = true
 
 [[files]]
 file = "mods/archaicfix.pw.toml"
-hash = "08c00aafcfc48e57eb8d343cff939d067dc409395f98ed770329c11d78ec52a7"
+hash = "586cb8aea1c6bab41dde354b498e23149ddcb25a4151b9bdc2f23202d3cbdb4a"
 metafile = true
 
 [[files]]
@@ -2074,7 +2074,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "905aed50296082c69f54c3ce97bab22c13aee65a7ca0da73047c61c325a15d7f"
+hash = "e33c3766094f69714ef2d079c88bcb762e7bd532158ac948cb7ac21f8f57bbe5"
 metafile = true
 
 [[files]]
@@ -2114,7 +2114,7 @@ metafile = true
 
 [[files]]
 file = "mods/serializationisbad.pw.toml"
-hash = "ecc928d5a6f9fd0d4a3b015e174bf54da4db56dc143512cb93d96954113b1547"
+hash = "0e523af204e86543bd07267761b2ffedbd78dd77422fe6ef47e62891d7e3dcc9"
 metafile = true
 
 [[files]]

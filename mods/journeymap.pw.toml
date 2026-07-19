@@ -1,13 +1,13 @@
 name = "JourneyMap"
-filename = "journeymap-forge-1.7.10-6.0.0-beta.2.jar"
+filename = "journeymap-forge-1.7.10-6.0.0-beta.3.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b03af1da97ecf06381bbfe104d36c69749b7f6cd"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/BOC4yOQ0/journeymap-forge-1.7.10-6.0.0-beta.3.jar"
+hash-format = "sha512"
+hash = "8ae8c2295e8eb9f42ccacb99c3fa2a84c449feba93dfde2cd10dc558a8ef5eebf22d7a015806488cf1313a779b4c6ca41762322d7e876c8b3d77e26b14873ac1"
 
 [update]
-[update.curseforge]
-file-id = 8448402
-project-id = 32274
+[update.modrinth]
+mod-id = "lfHFW1mp"
+version = "BOC4yOQ0"

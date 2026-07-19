@@ -3,11 +3,11 @@ filename = "archaicfix-0.8.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "bc23c0b52560089424d84c1ff4e9ac1d04fb83e4"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/xTJanN3v/versions/pHrxpfYF/archaicfix-0.8.0.jar"
+hash-format = "sha512"
+hash = "d55f3f2611533cc01e7e2463110c011281574a3a5abc6334b6ed8929f8288b3f23ae74687b0b51c1fda7d4562bd842205c0964523a852120206c5cc96027c414"
 
 [update]
-[update.curseforge]
-file-id = 8125364
-project-id = 677782
+[update.modrinth]
+mod-id = "xTJanN3v"
+version = "pHrxpfYF"
