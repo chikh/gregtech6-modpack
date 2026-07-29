@@ -2048,6 +2048,11 @@ hash = "579f27fc9021913819f613a85fbae89eaa9ff0d1e87c813b81359c095bf4880b"
 metafile = true
 
 [[files]]
+file = "mods/fps-reducer.pw.toml"
+hash = "cc839b724ef358d09019655c7d1d399aa1a771b02dd33b5e315c6eaf936f7514"
+metafile = true
+
+[[files]]
 file = "mods/gregtech.pw.toml"
 hash = "09983d602cc373d0c17cb68b9a439ee5fd82635afb2ca35f336cfa2dece269df"
 metafile = true
