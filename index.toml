@@ -2038,6 +2038,11 @@ hash = "5965fd9f365a5f2d1e8133fec44a9b9b5f01fd1c59163f46781b8e56eb9087bd"
 metafile = true
 
 [[files]]
+file = "mods/crafttweaker.pw.toml"
+hash = "5889d46b46c634448d39e27eb7dd9f250095733729b3e7f96fa2e98e672c1ff7"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "58521cdd86b50433545c6adc4f304157d81101884b1cb774da470d244e933aa1"
 metafile = true
@@ -2118,6 +2123,11 @@ hash = "ae912ee0f90561201244caf70ad5714c4147abff2e1955b269635c6c9557ed6a"
 metafile = true
 
 [[files]]
+file = "mods/pams-harvestcraft.pw.toml"
+hash = "5cd824f1d1a4bfd2a90504eeed416bdb68fd55bbcd93e137ff1c651794d95943"
+metafile = true
+
+[[files]]
 file = "mods/serializationisbad.pw.toml"
 hash = "0e523af204e86543bd07267761b2ffedbd78dd77422fe6ef47e62891d7e3dcc9"
 metafile = true
@@ -2151,6 +2161,10 @@ metafile = true
 file = "mods/wawla.pw.toml"
 hash = "094b98b475c35e631a9bb598b6c0e56fc08fa6e37d9e8dac014adb354d5ac7fe"
 metafile = true
+
+[[files]]
+file = "scripts/pam.zs"
+hash = "40ef0ced8695b4c13498429026d505944cdc80f28667a266ad9b35f688257b61"
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
