@@ -1,15 +1,15 @@
 name = "Hodgepodge"
-filename = "hodgepodge-2.7.173.jar"
+filename = "hodgepodge-2.7.217.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.7.173/hodgepodge-2.7.173.jar"
+url = "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.7.217/hodgepodge-2.7.217.jar"
 hash-format = "sha256"
-hash = "64b88e5685525843d529c8313d1afeb88b52468943059133739956b42ac2fbfd"
+hash = "bace1388077b6a8a1dd46a27eab35caef61c1913fe417f3120b02afbcd1c1f38"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/Hodgepodge"
-tag = "2.7.173"
+tag = "2.7.217"

@@ -1,15 +1,15 @@
 name = "CodeChickenCore"
-filename = "CodeChickenCore-1.4.16.jar"
+filename = "CodeChickenCore-1.4.22.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.4.16/CodeChickenCore-1.4.16.jar"
+url = "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.4.22/CodeChickenCore-1.4.22.jar"
 hash-format = "sha256"
-hash = "c965f63fdde8451afbb056551128eef2452b9273366bcd098624ee5e17954954"
+hash = "0ff66294703701f156fb493265bf5b3572c4566127ce895095332d2cfe9205c1"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/CodeChickenCore"
-tag = "1.4.16"
+tag = "1.4.22"

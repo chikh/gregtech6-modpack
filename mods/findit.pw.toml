@@ -1,15 +1,15 @@
 name = "FindIt"
-filename = "findit-1.4.3.jar"
+filename = "findit-1.4.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/FindIt/releases/download/1.4.3/findit-1.4.3.jar"
+url = "https://github.com/GTNewHorizons/FindIt/releases/download/1.4.7/findit-1.4.7.jar"
 hash-format = "sha256"
-hash = "2f607496567689fccdaae6618148fda54276cfc55d73797f0c1a32288585936b"
+hash = "e1f4352e7667285482167ad19a0dc9247b7f2ee2bc7eb4a312512954f40b9021"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/FindIt"
-tag = "1.4.3"
+tag = "1.4.7"

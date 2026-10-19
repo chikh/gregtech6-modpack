@@ -1,13 +1,13 @@
 name = "Euphoria Patches"
-filename = "EuphoriaPatcher-1.9.3-r5.8.1-forge1.7.10.jar"
+filename = "EuphoriaPatcher-1.10.5-r5.9.3-forge1.7.10.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4H6sumDB/versions/KCj70UqE/EuphoriaPatcher-1.9.3-r5.8.1-forge1.7.10.jar"
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/3HotjtC0/EuphoriaPatcher-1.10.5-r5.9.3-forge1.7.10.jar"
 hash-format = "sha512"
-hash = "f255908d0479971ff46bc6788100cd66ee8f35bed07cb1b26b6b5d874f6dc01335b39731608a3d714e7462a7a2e8de9bdfbb1e4e92207968e729c1393480607a"
+hash = "1a1f683e8340eb78d927893fa13f77af2fad9ba865379d4c37a7cee174f6f65a0fe023518d4bb7cd5a36276ad8b900bbd6c711b19fb46aa93d10cefd920b61ee"
 
 [update]
 [update.modrinth]
 mod-id = "4H6sumDB"
-version = "KCj70UqE"
+version = "3HotjtC0"

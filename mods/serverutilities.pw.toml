@@ -1,15 +1,15 @@
 name = "ServerUtilities"
-filename = "ServerUtilities-2.4.3.jar"
+filename = "ServerUtilities-2.4.21.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.4.3/ServerUtilities-2.4.3.jar"
+url = "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.4.21/ServerUtilities-2.4.21.jar"
 hash-format = "sha256"
-hash = "15f5885e95ed11d500bc75cd648367f1da022f7be2b2da138c775622137e96f3"
+hash = "ffce90c95e65abe0313a0e3c7b43bd64310085812d617960ab350005833b2b9a"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/ServerUtilities"
-tag = "2.4.3"
+tag = "2.4.21"

@@ -1,15 +1,15 @@
 name = "NotEnoughItems"
-filename = "NotEnoughItems-2.8.114-GTNH.jar"
+filename = "NotEnoughItems-2.8.162-GTNH.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.8.114-GTNH/NotEnoughItems-2.8.114-GTNH.jar"
+url = "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.8.162-GTNH/NotEnoughItems-2.8.162-GTNH.jar"
 hash-format = "sha256"
-hash = "fe2c74485e47a337cb0899f14206370471397031418414294478e528c6720528"
+hash = "cc4190b66573177a919f96b405b71b3d1bc190b503ad275f8561212c0e464b2d"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "GTNewHorizons/NotEnoughItems"
-tag = "2.8.114-GTNH"
+tag = "2.8.162-GTNH"
