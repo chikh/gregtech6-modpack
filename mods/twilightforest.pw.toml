@@ -1,0 +1,15 @@
+name = "twilightforest"
+filename = "TwilightForest-2.7.45.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GTNewHorizons/twilightforest/releases/download/2.7.45/TwilightForest-2.7.45.jar"
+hash-format = "sha256"
+hash = "84eb70c61c8e73e2dc7c5e5a332789f379ed1b31bf70b51f25146affb182a818"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "GTNewHorizons/twilightforest"
+tag = "2.7.45"
