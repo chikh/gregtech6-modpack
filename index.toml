@@ -2092,7 +2092,7 @@ metafile = true
 
 [[files]]
 file = "mods/gregtech.pw.toml"
-hash = "9a2de2418fd5ae1befd90874d2e9c4877266f999890d36cce1ba3c5bdd0b72bc"
+hash = "f52ce90ebb68d9d0d2bb116cc9e36748fd015cdb0f3fe7e7e9ca0e5759a1006c"
 metafile = true
 
 [[files]]

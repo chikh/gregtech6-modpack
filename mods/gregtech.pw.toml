@@ -1,8 +1,8 @@
 name = "gregtech"
-filename = "gregtech_1.7.10-6-20260615.100138-296.jar"
+filename = "gregtech_1.7.10-6-20261120.193142-298.jar"
 side = "both"
 
 [download]
-url = "https://gregtech.mechaenetia.com/com/gregoriust/gregtech/gregtech_1.7.10/6-SNAPSHOT/gregtech_1.7.10-6-20260615.100138-296.jar"
+url = "https://gregtech.mechaenetia.com/com/gregoriust/gregtech/gregtech_1.7.10/6-SNAPSHOT/gregtech_1.7.10-6-20261120.193142-298.jar"
 hash-format = "sha256"
-hash = "93f4ab456aa70ca2bccc10e7bbc1f8ad79f721ef5de09c4932ad8ba4b1007790"
+hash = "d7c7405be181e1e9a97b4d7e256415d21f23ee27f0fceca33b954d75d2f84e0f"
