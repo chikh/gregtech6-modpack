@@ -1,6 +1,6 @@
 name = "MouseTweaks"
 filename = "MouseTweaks-2.5.4-GTNH.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://github.com/GTNewHorizons/MouseTweaks/releases/download/2.5.4-GTNH/MouseTweaks-2.5.4-GTNH.jar"

@@ -2002,7 +2002,7 @@ hash = "713dc2248488934fc04d6bd62eb27be374bdc4baf428eeabcb2fd98257496a3b"
 
 [[files]]
 file = "mods/angelica.pw.toml"
-hash = "5bebc087167a6b157450f327c6a0cbe1bc9c9405eb53db05341d7f619bd6b3b2"
+hash = "db9a88adba29ab94b00e3d53e00e2769ce0abaa21135c022a00b887d9f422655"
 metafile = true
 
 [[files]]
@@ -2137,7 +2137,7 @@ metafile = true
 
 [[files]]
 file = "mods/mousetweaks.pw.toml"
-hash = "8a6dd3fc8446f92fa8b6a8ede79ab85b250e9a1df3cd7841e2b17ad9376a6897"
+hash = "564e6d935a9ed4d2d591c12e5644bda3d19c5fa48749eecef133c3dc98056472"
 metafile = true
 
 [[files]]
