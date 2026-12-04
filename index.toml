@@ -2106,6 +2106,11 @@ hash = "fc6db01b56da86bef7c21011ecfadf5b4371bfc3793c4adad9d0265dc2112f2a"
 metafile = true
 
 [[files]]
+file = "mods/healer.pw.toml"
+hash = "c8a188b12912cd18ee68c3d9b343e1c96f36e10dccee8ae34dae5b244326a7b6"
+metafile = true
+
+[[files]]
 file = "mods/hodgepodge.pw.toml"
 hash = "a6efa688c29709828933384cf9f6ee271a0dcfa11286846899508652385ec755"
 metafile = true
