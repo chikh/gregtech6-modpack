@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/AM2/AM2.cfg"
+hash = "0dfd51427913c5a473f13dbf59a8117876840b4b750491b1a89989e5bdd20524"
+
+[[files]]
+file = "config/AM2/SkillConf.cfg"
+hash = "defd535a8fd893beb2ca44ab6710792ae3b795a2d07e8378511f41e8c945244f"
+
+[[files]]
 file = "config/ActuallyAdditions.cfg"
 hash = "f8a0710eb720f399e0241283b9642fccd9bdc6f3668b3c44da446760597de4be"
 
@@ -2006,6 +2014,11 @@ hash = "db9a88adba29ab94b00e3d53e00e2769ce0abaa21135c022a00b887d9f422655"
 metafile = true
 
 [[files]]
+file = "mods/animationapi.pw.toml"
+hash = "7e8a5cb62335d809a2dfcae69b1390ae93bdd2d66bef79581c04de231f219fb8"
+metafile = true
+
+[[files]]
 file = "mods/applecore.pw.toml"
 hash = "fb7ada94a811eef796d6a7ea8bb1e5f60db5bac01cc5839165bc3160a5bc1649"
 metafile = true
@@ -2023,6 +2036,11 @@ metafile = true
 [[files]]
 file = "mods/aroma1997s-dimensional-world.pw.toml"
 hash = "285b98c346263a4d66b4c942a29aa431787933571bb9df2f07ee0a92476bea01"
+metafile = true
+
+[[files]]
+file = "mods/ars-magica-2.pw.toml"
+hash = "7cfa8bfdd183fccea0bb433d85fa0fd0973afedd4c011aa931f2cc3617c54f53"
 metafile = true
 
 [[files]]
