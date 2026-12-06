@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 VERSION="0.1.0" # TODO: get from pack.toml
 
 ZIP_NAME="GT6-minimal-$VERSION.zip"
@@ -12,7 +14,6 @@ TARGET=$DIST/target
 mkdir -p $TARGET
 
 cp -r $CACHE/* $TARGET/ # TODO: autoinstall lwjgli3fy
-cp $SCRIPTS/run.sh $TARGET/
 cp $SCRIPTS/java9args.txt $TARGET/
 
 cd $TARGET

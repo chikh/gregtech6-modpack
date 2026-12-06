@@ -1,0 +1,29 @@
+services:
+  gt6:
+    image: itzg/minecraft-server:java25
+    tty: true
+    stdin_open: true
+    ports:
+      - "25566:25565"
+    environment:
+      TZ: "Europe/Amsterdam"
+      EULA: "TRUE"
+      TYPE: CUSTOM
+      GENERIC_PACKS: GT6-minimal-0.1.0
+      GENERIC_PACKS_SUFFIX: .zip
+      GENERIC_PACKS_PREFIX: /modpacks/
+      CUSTOM_SERVER: "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.39/lwjgl3ify-3.0.39-forgePatches.jar"
+      JVM_OPTS: "-XX:+UseZGC -XX:+UseCompactObjectHeaders -Dfml.readTimeout=600 @java9args.txt"
+      MEMORY: "4G"
+      MOTD: "Gregtech 6 Server"
+      DIFFICULTY: "normal"
+      ENABLE_COMMAND_BLOCK: "true"
+      SPAWN_PROTECTION: 1
+      VIEW_DISTANCE: 10
+      VERSION: "1.7.10"
+      MODE: 0
+      ONLINE_MODE: "true"
+      ALLOW_FLIGHT: "TRUE"
+    volumes:
+      - ./data/gt6-minimal:/data
+      - ./modpacks:/modpacks
