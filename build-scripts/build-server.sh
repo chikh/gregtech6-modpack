@@ -2,20 +2,22 @@
 
 set -e
 
-VERSION="0.1.0" # TODO: get from pack.toml
-
-ZIP_NAME="GT6-minimal-$VERSION.zip"
 SCRIPTS=$(realpath $(dirname $0))
 PACK_ROOT=$SCRIPTS/..
 CACHE=$PACK_ROOT/cache
 DIST=$PACK_ROOT/dist
 TARGET=$DIST/target
 
-mkdir -p $TARGET
+. "$SCRIPTS/versions.sh" # PACK_VERSION, MC_VERSION, FORGE_VERSION, LWJGL3IFY_VERSION
 
-# Downloads the lwjgl3ify forgePatches jar matching mods/lwjgl3ify.pw.toml into cache/.
-# TODO: the Mojang server jar, the Forge universal jar and libraries/ still have to be placed in cache/ by hand.
+ZIP_NAME="GT6-minimal-$PACK_VERSION.zip"
+
+# Fill cache/: Forge, the Mojang server jar and libraries/, plus the lwjgl3ify forgePatches jar.
+# Both scripts do nothing when cache/ is already up to date.
+$SCRIPTS/fetch-forge.sh
 $SCRIPTS/fetch-lwjgl3ify.sh
+
+mkdir -p $TARGET
 
 cp -r $CACHE/* $TARGET/
 cp $SCRIPTS/java9args.txt $TARGET/
@@ -27,6 +29,10 @@ java -jar $SCRIPTS/packwiz-installer-bootstrap.jar -g --side server $PACK_ROOT/p
 rm -f $DIST/$ZIP_NAME && zip -r $DIST/$ZIP_NAME .
 
 cd -
+
+# Versions for docker-compose.yml. Copy this file next to it, or pass it with:
+#   docker compose --env-file dist/.env -f build-scripts/docker-compose.yml up
+printf 'PACK_VERSION=%s\nLWJGL3IFY_VERSION=%s\n' "$PACK_VERSION" "$LWJGL3IFY_VERSION" > $DIST/.env
 
 rm -r $TARGET
 

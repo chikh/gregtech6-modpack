@@ -9,11 +9,11 @@ services:
       TZ: "Europe/Amsterdam"
       EULA: "TRUE"
       TYPE: CUSTOM
-      GENERIC_PACKS: GT6-minimal-0.1.0
+      GENERIC_PACKS: "GT6-minimal-${PACK_VERSION:?missing, run build-scripts/build-server.sh and pass --env-file dist/.env}"
       GENERIC_PACKS_SUFFIX: .zip
       GENERIC_PACKS_PREFIX: /modpacks/
-      # keep this version in sync with mods/lwjgl3ify.pw.toml
-      CUSTOM_SERVER: "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.39/lwjgl3ify-3.0.39-forgePatches.jar"
+      # PACK_VERSION and LWJGL3IFY_VERSION come from dist/.env, written by build-server.sh
+      CUSTOM_SERVER: "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/${LWJGL3IFY_VERSION:?missing, run build-scripts/build-server.sh and pass --env-file dist/.env}/lwjgl3ify-${LWJGL3IFY_VERSION}-forgePatches.jar"
       JVM_OPTS: "-XX:+UseZGC -XX:+UseCompactObjectHeaders -Dfml.readTimeout=600 @java9args.txt"
       MEMORY: "4G"
       MOTD: "Gregtech 6 Server"

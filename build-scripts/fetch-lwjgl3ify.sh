@@ -10,11 +10,8 @@ PACK_ROOT=$SCRIPTS/..
 CACHE=$PACK_ROOT/cache
 HASHES=$SCRIPTS/lwjgl3ify-forgePatches.sha256
 
-VERSION=$(sed -n 's/^filename = "lwjgl3ify-\(.*\)\.jar"$/\1/p' "$PACK_ROOT/mods/lwjgl3ify.pw.toml")
-if [ -z "$VERSION" ]; then
-  echo "Could not read the lwjgl3ify version from mods/lwjgl3ify.pw.toml" >&2
-  exit 1
-fi
+. "$SCRIPTS/versions.sh"
+VERSION=$LWJGL3IFY_VERSION
 
 JAR="lwjgl3ify-$VERSION-forgePatches.jar"
 URL="https://github.com/GTNewHorizons/lwjgl3ify/releases/download/$VERSION/$JAR"
