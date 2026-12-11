@@ -12,6 +12,7 @@ services:
       GENERIC_PACKS: GT6-minimal-0.1.0
       GENERIC_PACKS_SUFFIX: .zip
       GENERIC_PACKS_PREFIX: /modpacks/
+      # keep this version in sync with mods/lwjgl3ify.pw.toml
       CUSTOM_SERVER: "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.39/lwjgl3ify-3.0.39-forgePatches.jar"
       JVM_OPTS: "-XX:+UseZGC -XX:+UseCompactObjectHeaders -Dfml.readTimeout=600 @java9args.txt"
       MEMORY: "4G"

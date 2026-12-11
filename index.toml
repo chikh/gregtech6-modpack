@@ -21,10 +21,6 @@ file = "config/BetterFoliage.cfg"
 hash = "40a268073d25df7d3b10b8ee3e7d34768b083532a5a3507ddfc17c79228ea1dc"
 
 [[files]]
-file = "config/BiblioCraft.cfg"
-hash = "6ea4ecaf00cf3bf02ed6b79a8a9b5a97b430c129ed239dba35f9dd6e046ffa61"
-
-[[files]]
 file = "config/BigReactors/BigReactors.cfg"
 hash = "e918964ba8b3bbaa3a5329f67e760daa958bacbfa2c8f7f71ec31c92b9f89a47"
 
@@ -2051,11 +2047,6 @@ metafile = true
 [[files]]
 file = "mods/betterstorage.pw.toml"
 hash = "1cacf48b2b402b85126c8bd7c3052c2565a5bc3155b2b146670fed9c17ba9669"
-metafile = true
-
-[[files]]
-file = "mods/bibliocraft.pw.toml"
-hash = "348cdb59de511d7b3385418ceeaaf0332075d4e5edd9fd8f354f205c284bde3e"
 metafile = true
 
 [[files]]

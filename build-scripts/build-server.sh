@@ -13,7 +13,11 @@ TARGET=$DIST/target
 
 mkdir -p $TARGET
 
-cp -r $CACHE/* $TARGET/ # TODO: autoinstall lwjgli3fy
+# Downloads the lwjgl3ify forgePatches jar matching mods/lwjgl3ify.pw.toml into cache/.
+# TODO: the Mojang server jar, the Forge universal jar and libraries/ still have to be placed in cache/ by hand.
+$SCRIPTS/fetch-lwjgl3ify.sh
+
+cp -r $CACHE/* $TARGET/
 cp $SCRIPTS/java9args.txt $TARGET/
 
 cd $TARGET
