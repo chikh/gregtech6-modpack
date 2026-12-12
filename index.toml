@@ -2050,11 +2050,6 @@ hash = "1cacf48b2b402b85126c8bd7c3052c2565a5bc3155b2b146670fed9c17ba9669"
 metafile = true
 
 [[files]]
-file = "mods/carbon-config.pw.toml"
-hash = "2b28afd24eea563dde28e1d30aaaa3a06f1a3a4187f78743b372d766fa6e9730"
-metafile = true
-
-[[files]]
 file = "mods/carpentersblocks.pw.toml"
 hash = "9512ea4bc863cb539d90f49b5e018e761c265dd225b755c03793085493116252"
 metafile = true
