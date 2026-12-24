@@ -2090,11 +2090,6 @@ hash = "cc839b724ef358d09019655c7d1d399aa1a771b02dd33b5e315c6eaf936f7514"
 metafile = true
 
 [[files]]
-file = "mods/gravitation-suite-neo.pw.toml"
-hash = "e9f9e43f72f6b834263a3b318dfa2ca3599ef166ccae09d833c79ccb875e01d1"
-metafile = true
-
-[[files]]
 file = "mods/gregtech.pw.toml"
 hash = "f52ce90ebb68d9d0d2bb116cc9e36748fd015cdb0f3fe7e7e9ca0e5759a1006c"
 metafile = true
